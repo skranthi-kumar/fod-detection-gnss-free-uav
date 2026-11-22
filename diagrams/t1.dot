@@ -1,0 +1,55 @@
+digraph G {
+rankdir=TB; newrank=true; nodesep=0.35; ranksep=0.42; fontname="Helvetica"; bgcolor="white"; pad=0.3;
+node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#eef3f8", color="#3b4a5a", penwidth=1.3, margin="0.18,0.08"];
+edge [fontname="Helvetica", fontsize=9.5, color="#3b4a5a", penwidth=1.2];
+label=<<b>Task 1 — AI architecture: raw camera feed → detected, classified, prioritised FOD alert</b><br/><font point-size="11">3 neural networks (purple) · everything after them is deterministic and auditable · all stages run on 1× NVIDIA L4 (~39% load)</font>>; labelloc=t; fontsize=16;
+
+subgraph cluster_pod { label=<<b>ON THE RIG</b>>; style="rounded,dashed"; color="#1f6fb2"; fontcolor="#1f6fb2";
+  cam [label=<<b>2 pods × colour + mono camera</b><br/>LUCID Atlas IP67, IMX540<br/>5,320 × 4,600 px · 33 µs · 4.1 fps<br/>0.548 mm/px → 3 mm = 5.5 px>, fillcolor="#dce9f7"];
+}
+pose [label=<<b>RTK GNSS-INS + PTP</b> (vehicle)<br/>pose stamped at the<br/>exposure instant (&lt;1 ms)>, fillcolor="#fbe3e1"];
+subgraph cluster_gpu { label=<<b>IN THE CAB — 1× NVIDIA L4, TensorRT FP16</b>>; style="rounded,dashed"; color="#2c7a3b"; fontcolor="#2c7a3b";
+  gate [label=<<b>Stage 0 · Mode + quality gate</b><br/>rules on exposure, gain, sharpness, glare>];
+  ok [shape=diamond, style="filled", fillcolor="#fff7e0", label="Frame\nusable?", margin="0.05,0.03"];
+  cov [label=<<b>Coverage map</b><br/>tile marked "not inspected"<br/>→ re-scan lane>, fillcolor="#fde2e0"];
+  tile [label=<<b>Stage 1 · Tiling</b><br/>30 tiles of 1,024 px, 64 px overlap<br/>full resolution, never downscaled>];
+  det [label=<<b>Stage 2a · Detector — YOLO11n-P2</b><br/>stride-4 small-object head<br/>28.6 GFLOPs/tile · 89.0% on ≤ 8 px objects>, fillcolor="#e8defa", color="#6b3fa0"];
+  ano [label=<<b>Stage 2b · Anomaly — EfficientAD</b><br/>2×2 binned frame, trained on clean<br/>runway only → finds the unknown>, fillcolor="#e8defa", color="#6b3fa0"];
+  union [label=<<b>Candidate union</b><br/>boxes from 2a ∪ regions from 2b>, shape=box];
+  cls [label=<<b>Stage 3 · Verify + classify — ResNet-18 / EffNet-B0</b><br/>multi-view crops → Metallic · Organic · In-organic · General<br/>+ calibrated confidence (conformal thresholds)>, fillcolor="#e8defa", color="#6b3fa0"];
+  conf [shape=diamond, style="filled", fillcolor="#fff7e0", label="Confident\nclass?", margin="0.05,0.03"];
+  sm [label=<<b>Small-unclassified</b><br/>treated as Metallic<br/>(worst case for engines)>, fillcolor="#fde2e0"];
+  geo [label=<<b>Stage 4 · Geolocate + dedup</b> (Task 3)<br/>pixel → ray → runway plane → lat/lon<br/>3.9 cm RMS · merges repeat views>];
+  mem [label=<<b>Stage 5 · Site memory</b><br/>match against earlier passes>];
+  known [shape=diamond, style="filled", fillcolor="#fff7e0", label="Permanent\nfeature?", margin="0.05,0.03"];
+  logk [label="Logged, not alerted\n(crack, stud, paint)", fillcolor="#eeeeee"];
+  pri [label=<<b>Stage 6 · Priority rules</b><br/>class × size × runway zone>];
+}
+subgraph cluster_ops { label=<<b>OPERATIONS</b>>; style="rounded,dashed"; color="#b9770e"; fontcolor="#b9770e";
+  red [label=<<b>RED</b><br/>metallic / unclassified, or<br/>≥ 20 mm on centreline<br/>→ ATC, remove now>, fillcolor="#f5b7b1"];
+  amb [label=<<b>AMBER</b><br/>other classes on runway<br/>→ remove when practicable>, fillcolor="#fdebd0"];
+  lg [label=<<b>LOG</b><br/>shoulders, small organic<br/>→ scheduled, hotspot map>, fillcolor="#e5e8e8"];
+  op [label=<<b>Stage 7 · Operator console</b><br/>crop + class + size + position>, fillcolor="#fdf0d5"];
+  cf [shape=diamond, style="filled", fillcolor="#fff7e0", label="Operator\nconfirms?", margin="0.05,0.03"];
+  crew [label=<<b>Pickup crew</b><br/>RTK rover arrow to the object<br/>photographs + records true class>, fillcolor="#fdf0d5"];
+  neg [label="Hard negative\n(kept for training)", fillcolor="#eeeeee"];
+}
+subgraph cluster_off { label=<<b>OFFLINE — never changes the model in the field</b>>; style="rounded,dashed"; color="#777777"; fontcolor="#555555"; labelloc=b;
+  eng [label=<<b>Stage 8 · Data engine</b><br/>pickups = free labels · CUSUM drift monitor<br/>retrain → release gates → model registry>, fillcolor="#eeeeee"];
+}
+cam -> gate [label=" 2 × 100 MB/s"];
+pose -> geo [color="#c0392b", fontcolor="#c0392b", label=" pose @ exposure"];
+gate -> ok; ok -> cov [label=" no"]; ok -> tile [label=" yes"];
+tile -> det [label=" 123 tiles/s/camera"]; tile -> ano;
+det -> union; ano -> union; union -> cls [label=" crops"]; cls -> conf;
+conf -> geo [label=" yes"]; conf -> sm [label=" no"]; sm -> geo;
+geo -> mem -> known; known -> logk [label=" yes"]; known -> pri [label=" no — new"];
+pri -> red; pri -> amb; pri -> lg;
+red -> op; amb -> op; op -> cf; cf -> crew [label=" yes"]; cf -> neg [label=" no"];
+crew -> eng [label=" labels", style=dashed, color="#2c7a3b", fontcolor="#2c7a3b"]; neg -> eng [style=dashed, color="#2c7a3b"];
+lg -> eng [style=dashed, color="#777777"];
+eng -> det [label=" new certified engine", style=dashed, color="#6b3fa0", fontcolor="#6b3fa0", constraint=false];
+{rank=same; det; ano}
+{rank=same; pose; geo}
+{rank=same; red; amb; lg}
+}

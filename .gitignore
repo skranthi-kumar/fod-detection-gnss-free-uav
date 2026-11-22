@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# FOD-A dataset (download separately, see task1_experiments/README.md)
+data/FODPascalVOCFormat-V.2.1/
+
+# task1_experiments run artefacts
+task1_experiments/work/
+task1_experiments/model/
+task1_experiments/field_test/photos/
+task1_experiments/field_test/out_up*/

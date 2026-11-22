@@ -1,0 +1,38 @@
+digraph G {
+rankdir=TB; newrank=true; nodesep=0.3; ranksep=0.4; fontname="Helvetica"; pad=0.3;
+node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#eef3f8", color="#3b4a5a", penwidth=1.3, margin="0.15,0.07"];
+edge [fontname="Helvetica", fontsize=9.5, color="#3b4a5a", penwidth=1.2];
+label=<<b>Task 4 — Navigation estimator loop and in-flight integrity</b><br/><font point-size="11">runs on the Jetson Orin NX · ArduPilot only ever receives a checked, current-time ODOMETRY message</font>>; labelloc=t; fontsize=16;
+subgraph cluster_l { label=<<b>ESTIMATOR LOOP</b>>; style="rounded,dashed"; color="#1f6fb2"; fontcolor="#1f6fb2";
+  imu [label=<<b>IMU sample (200 Hz)</b><br/>propagate nominal state + 28 error states>, fillcolor="#fbe3e1"];
+  cf [shape=diamond, style=filled, fillcolor="#fff7e0", label="New camera\nframe?\n(20 Hz)", margin="0.04,0.02"];
+  vo [label=<<b>Visual odometry update</b><br/>rectify with measured attitude<br/>homography → Δpos, Δyaw<br/>scale from rangefinder (0.17%)>, fillcolor="#e9f5ec"];
+  mf [shape=diamond, style=filled, fillcolor="#fff7e0", label="Map fix\nready?\n(0.1–1 Hz)", margin="0.04,0.02"];
+  dl [label=<<b>DL map matcher</b><br/>retrieval → LightGlue → x, y, ψ<br/>+ calibrated Σ + p_wrong>, fillcolor="#e8defa", color="#6b3fa0"];
+  tst [shape=diamond, style=filled, fillcolor="#fff7e0", label="Passes T1 gate\n(χ² 99%), T2 ambiguity,\nT4 cap?", margin="0.04,0.02"];
+  dist [shape=diamond, style=filled, fillcolor="#fff7e0", label="Distinctive fix that\nconflicts? (T15)", margin="0.04,0.02"];
+  hyp [label=<<b>Open a second hypothesis</b><br/>later fixes decide which wins>, fillcolor="#fde2e0"];
+  upd [label=<<b>ESKF update at the image timestamp</b><br/>re-propagate from 2 s IMU buffer<br/>map-offset state removes ≤ 25 m bias>, fillcolor="#dce9f7"];
+  rej [label="Reject fix\n(logged, hard negative)", fillcolor="#eeeeee"];
+  pl [label=<<b>Protection level</b><br/>PL95 = 2.45·σ_h + 0.01·L_fix<br/>+ 15 integrity tests>, fillcolor="#dce9f7"];
+  out [label=<<b>ODOMETRY → ArduPilot EKF3 (30 Hz)</b><br/>reset_counter on jumps &gt; 5 m<br/>velocity trust set by level>, fillcolor="#fdf0d5"];
+}
+subgraph cluster_r { label=<<b>INTEGRITY LEVEL → WHAT THE UAV DOES</b>>; style="rounded,dashed"; color="#c0392b"; fontcolor="#c0392b";
+  n1 [label=<<b>NOMINAL</b>  σ_h ≤ 40 m<br/>PL95 ≤ 98 m · fly the mission>, fillcolor="#d5f5e3"];
+  n2 [label=<<b>DEGRADED</b>  40–60 m or 1.6 km without a fix<br/>matcher at max rate · steer to anchor tiles<br/>(villages, junctions) · climb 300 → 400 m>, fillcolor="#fcf3cf"];
+  n3 [label=<<b>UNRELIABLE</b>  60–120 m or a hard test fails<br/>loiter + particle-filter re-acquisition<br/>FC trusts companion velocity less>, fillcolor="#fdebd0"];
+  n4 [label=<<b>LOST</b>  &gt; 120 m<br/>retrace outbound keyframes → dead-reckon home<br/>→ land in a pre-planned safe area>, fillcolor="#f5b7b1"];
+  n1 -> n2 [label=" worse"]; n2 -> n3; n3 -> n4;
+  n2 -> n1 [label=" < 35 m after\n 2 accepted fixes", style=dashed, color="#2c7a3b", fontcolor="#2c7a3b"];
+  n3 -> n2 [style=dashed, color="#2c7a3b"];
+  wd [label=<<b>Companion dies?</b><br/>FC Lua watchdog → EKF source set 3<br/>→ ArduPilot failsafe lands. RTL never used.>, fillcolor="#eeeeee"];
+  n4 -> wd [style=invis];
+}
+imu -> cf; cf -> vo [label=" yes"]; cf -> mf [label=" no"]; vo -> mf;
+mf -> dl [label=" yes"]; mf -> pl [label=" no"]; dl -> tst;
+tst -> dist [label=" yes"]; tst -> rej [label=" no"];
+dist -> hyp [label=" yes"]; dist -> upd [label=" no"]; hyp -> upd [style=dashed];
+upd -> pl; rej -> pl; pl -> out; out -> imu [style=dashed, label=" next sample", constraint=false];
+pl -> n1 [color="#c0392b", penwidth=1.8, label=" grade"];
+{rank=same; imu; n1}
+}

@@ -1,0 +1,46 @@
+38400 tiles
+0 8s
+2000 91s
+4000 180s
+6000 273s
+8000 371s
+10000 462s
+12000 562s
+14000 684s
+16000 814s
+18000 949s
+20000 1069s
+22000 1168s
+24000 1267s
+26000 1361s
+28000 1462s
+30000 1566s
+32000 1668s
+34000 1770s
+36000 1867s
+38000 1956s
+textured 13 0.15 tophat_9 99.9 [99.5, 100.0] (n=1200) fail
+textured 13 0.3 tophat_11 99.8 [99.3, 99.9] (n=1200) fail
+textured 13 0.5 lc31 99.8 [99.3, 99.9] (n=1200) fail
+textured 42 0.15 tophat_9 99.8 [99.4, 100.0] (n=1200) fail
+textured 42 0.3 lc31 99.5 [98.9, 99.8] (n=1200) fail
+textured 42 0.5 lc31 99.5 [98.9, 99.8] (n=1200) fail
+textured 100 0.15 tophat_11 99.7 [99.1, 99.9] (n=1200) fail
+textured 100 0.3 lc31 99.7 [99.1, 99.9] (n=1200) fail
+textured 100 0.5 lc31 99.3 [98.7, 99.7] (n=1200) fail
+textured 250 0.15 lc31 99.6 [99.0, 99.9] (n=1200) fail
+textured 250 0.3 tophat_9 99.6 [99.0, 99.9] (n=1200) fail
+textured 250 0.5 lc31_bin2 99.2 [98.6, 99.7] (n=1200) fail
+noise_only 13 0.15 lc31_bin2 99.6 [99.0, 99.9] (n=1200) fail
+noise_only 13 0.3 lc31_bin2 99.5 [98.9, 99.8] (n=1200) fail
+noise_only 13 0.5 lc31_bin2 99.4 [98.8, 99.8] (n=1200) fail
+noise_only 42 0.15 lc31_bin2 99.8 [99.3, 99.9] (n=1200) fail
+noise_only 42 0.3 lc31 98.9 [98.2, 99.4] (n=1200) fail
+noise_only 42 0.5 lc31_bin2 98.8 [97.9, 99.3] (n=1200) fail
+noise_only 100 0.15 lc31 99.5 [98.9, 99.8] (n=1200) fail
+noise_only 100 0.3 lc31_bin2 98.1 [97.1, 98.8] (n=1200) fail
+noise_only 100 0.5 lc31 91.5 [89.8, 93.0] (n=1200) fail
+noise_only 250 0.15 lc31_bin2 98.6 [97.7, 99.2] (n=1200) fail
+noise_only 250 0.3 lc31 88.5 [86.6, 90.3] (n=1200) fail
+noise_only 250 0.5 lc31 73.8 [71.2, 76.3] (n=1200) fail
+done 1974 s

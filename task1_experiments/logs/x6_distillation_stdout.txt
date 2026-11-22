@@ -1,0 +1,6 @@
+[     0s] trained (a)
+[     0s] trained (b)
+[   161s] teacher all 97.7 [97.2, 98.1] (n=4566) | <=8px 79.9 [79.1, 80.7] (n=10048)
+[   284s] student_labels_only all 99.2 [98.9, 99.4] (n=4566) | <=8px 89.0 [88.4, 89.6] (n=10048)
+[   426s] student_distilled all 99.2 [98.9, 99.4] (n=4566) | <=8px 88.4 [87.7, 89.0] (n=10048)
+[   426s] {'criterion': 'distilled student <=8px recall within 2.0 points of teacher (point estimates) AND FLOPs <= 40% of teacher', 'teacher_minus_distilled_points': -8.479299363057324, 'ci_overlap': False, 'distill_vs_labels_only_points': -0.6269904458598652, 'mcnemar_teacher_vs_distilled_small': {'only_a': 108, 'only_b': 960, 'p_value': 2.4191089683970854e-171}, 'mcnemar_labels_only_vs_distilled_small': {'only_a': 254, 'only_b': 191, 'p_value': 0.0032471788576350566}, 'flops_teacher_YOLO11s': 55.0, 'flops_student_YOLO11n_P2': 28.6, 'flops_ratio': 0.52, 'recall_part_pass': True, 'flops_part_pass': False, 'pass_': False}

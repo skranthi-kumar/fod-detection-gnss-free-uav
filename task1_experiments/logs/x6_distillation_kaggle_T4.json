@@ -1,0 +1,156 @@
+{
+ "results": {
+  "teacher": {
+   "all_objects": {
+    "recall": {
+     "value": 0.9770039421813403,
+     "ci95": [
+      0.9722295373642542,
+      0.9811539088550838
+     ],
+     "k": 4461,
+     "n": 4566
+    },
+    "recall_small": {
+     "value": 1.0,
+     "ci95": [
+      0.9781530791693882,
+      1.0
+     ],
+     "k": 167,
+     "n": 167
+    },
+    "precision": {
+     "value": 0.927828618968386,
+     "ci95": [
+      0.9201470882777381,
+      0.9349855806881858
+     ],
+     "k": 4461,
+     "n": 4808
+    },
+    "false_positives": 347
+   },
+   "small_le8px_pooled": {
+    "value": 0.7990644904458599,
+    "ci95": [
+     0.7910937561127511,
+     0.8068615125072399
+    ],
+    "k": 8029,
+    "n": 10048
+   }
+  },
+  "student_labels_only": {
+   "all_objects": {
+    "recall": {
+     "value": 0.9916776171703898,
+     "ci95": [
+      0.988594606291929,
+      0.9941040481545292
+     ],
+     "k": 4528,
+     "n": 4566
+    },
+    "recall_small": {
+     "value": 1.0,
+     "ci95": [
+      0.9781530791693882,
+      1.0
+     ],
+     "k": 167,
+     "n": 167
+    },
+    "precision": {
+     "value": 0.9214489214489214,
+     "ci95": [
+      0.9135719155959127,
+      0.9288207715693557
+     ],
+     "k": 4528,
+     "n": 4914
+    },
+    "false_positives": 386
+   },
+   "small_le8px_pooled": {
+    "value": 0.8901273885350318,
+    "ci95": [
+     0.8838494410530154,
+     0.8961782012381143
+    ],
+    "k": 8944,
+    "n": 10048
+   }
+  },
+  "student_distilled": {
+   "all_objects": {
+    "recall": {
+     "value": 0.9918966272448533,
+     "ci95": [
+      0.9888477067690955,
+      0.9942882443834582
+     ],
+     "k": 4529,
+     "n": 4566
+    },
+    "recall_small": {
+     "value": 1.0,
+     "ci95": [
+      0.9781530791693882,
+      1.0
+     ],
+     "k": 167,
+     "n": 167
+    },
+    "precision": {
+     "value": 0.9242857142857143,
+     "ci95": [
+      0.9165209597439181,
+      0.9315402970217468
+     ],
+     "k": 4529,
+     "n": 4900
+    },
+    "false_positives": 371
+   },
+   "small_le8px_pooled": {
+    "value": 0.8838574840764332,
+    "ci95": [
+     0.8774315732091796,
+     0.8900599671469719
+    ],
+    "k": 8881,
+    "n": 10048
+   }
+  }
+ },
+ "summary": {
+  "criterion": "distilled student <=8px recall within 2.0 points of teacher (point estimates) AND FLOPs <= 40% of teacher",
+  "teacher_minus_distilled_points": -8.479299363057324,
+  "ci_overlap": false,
+  "distill_vs_labels_only_points": -0.6269904458598652,
+  "mcnemar_teacher_vs_distilled_small": {
+   "only_a": 108,
+   "only_b": 960,
+   "p_value": 2.4191089683970854e-171
+  },
+  "mcnemar_labels_only_vs_distilled_small": {
+   "only_a": 254,
+   "only_b": 191,
+   "p_value": 0.00324717885763502
+  },
+  "flops_teacher_YOLO11s": 55.0,
+  "flops_student_YOLO11n_P2": 28.6,
+  "flops_ratio": 0.52,
+  "recall_part_pass": true,
+  "flops_part_pass": false,
+  "pass_": false
+ },
+ "runtime_s": 3895,
+ "distillation": {
+  "model": null,
+  "w_cls": 2.0,
+  "w_box": 1.0,
+  "T": 1.0
+ }
+}

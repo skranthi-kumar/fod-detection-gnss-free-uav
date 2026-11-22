@@ -1,0 +1,6 @@
+numpy>=1.24
+opencv-python>=4.8
+matplotlib>=3.7
+Pillow>=10.0
+pytest>=7.0
+# optional: graphviz (system package) for diagrams/*.dot; pandoc + Chrome for report/build

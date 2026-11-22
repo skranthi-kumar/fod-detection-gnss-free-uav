@@ -1,0 +1,2817 @@
+{
+ "rule": "max dev recall s.t. dev false alarms <= 2 per m2; reported once on test",
+ "n_dev_objects": 7,
+ "n_test_objects": 37,
+ "selected": {
+  "zoom": 1,
+  "model": "day_model_YOLO11s",
+  "conf": 0.45,
+  "dev": {
+   "recall": 0.7142857142857143,
+   "hits": 5,
+   "objects": 7,
+   "recall_ci95": [
+    0.2904208637373427,
+    0.9633074338239145
+   ],
+   "false_alarms": 2,
+   "area_m2": 7.56,
+   "fa_per_m2": 0.2645647341991774,
+   "fa_per_m2_ci95": [
+    0.032040016699279306,
+    0.9556987862417321
+   ],
+   "per_object": [
+    [
+     "A12",
+     "washer",
+     true
+    ],
+    [
+     "A13",
+     "button",
+     true
+    ],
+    [
+     "A14",
+     "nut",
+     true
+    ],
+    [
+     "A15",
+     "nut",
+     true
+    ],
+    [
+     "A16",
+     "washer",
+     true
+    ],
+    [
+     "A19",
+     "needle",
+     false
+    ],
+    [
+     "A20",
+     "needle",
+     false
+    ]
+   ]
+  },
+  "test": {
+   "recall": 0.0,
+   "hits": 0,
+   "objects": 37,
+   "recall_ci95": [
+    0.0,
+    0.09489058741498987
+   ],
+   "false_alarms": 1,
+   "area_m2": 12.75,
+   "fa_per_m2": 0.07840250029608327,
+   "fa_per_m2_ci95": [
+    0.0019849794479844664,
+    0.4368307726077573
+   ],
+   "per_object": [
+    [
+     "B1",
+     "key head",
+     false
+    ],
+    [
+     "B1",
+     "white plastic",
+     false
+    ],
+    [
+     "B1",
+     "white bit",
+     false
+    ],
+    [
+     "B1",
+     "dark bit",
+     false
+    ],
+    [
+     "B2",
+     "key head",
+     false
+    ],
+    [
+     "B2",
+     "white plastic",
+     false
+    ],
+    [
+     "B2",
+     "white bit",
+     false
+    ],
+    [
+     "B2",
+     "dark bit",
+     false
+    ],
+    [
+     "B3",
+     "key head",
+     false
+    ],
+    [
+     "B3",
+     "white plastic",
+     false
+    ],
+    [
+     "B3",
+     "white bit",
+     false
+    ],
+    [
+     "B3",
+     "dark bit",
+     false
+    ],
+    [
+     "B4",
+     "key head",
+     false
+    ],
+    [
+     "B4",
+     "white plastic",
+     false
+    ],
+    [
+     "B4",
+     "white bit",
+     false
+    ],
+    [
+     "B4",
+     "dark bit",
+     false
+    ],
+    [
+     "B5",
+     "key head",
+     false
+    ],
+    [
+     "B5",
+     "white plastic",
+     false
+    ],
+    [
+     "B6",
+     "white plastic",
+     false
+    ],
+    [
+     "B6",
+     "white bit",
+     false
+    ],
+    [
+     "B9",
+     "white bit",
+     false
+    ],
+    [
+     "B10",
+     "white plastic",
+     false
+    ],
+    [
+     "B10",
+     "dark object",
+     false
+    ],
+    [
+     "B10",
+     "ring",
+     false
+    ],
+    [
+     "B11",
+     "white plastic",
+     false
+    ],
+    [
+     "B11",
+     "dark object",
+     false
+    ],
+    [
+     "B11",
+     "ring",
+     false
+    ],
+    [
+     "B12",
+     "dark object",
+     false
+    ],
+    [
+     "B12",
+     "ring",
+     false
+    ],
+    [
+     "B13",
+     "dark object",
+     false
+    ],
+    [
+     "B14",
+     "dark object",
+     false
+    ],
+    [
+     "B15",
+     "dark object",
+     false
+    ],
+    [
+     "B16",
+     "dark object",
+     false
+    ],
+    [
+     "B17",
+     "nut",
+     false
+    ],
+    [
+     "B17",
+     "dark object",
+     false
+    ],
+    [
+     "B18",
+     "nut",
+     false
+    ],
+    [
+     "B18",
+     "dark object",
+     false
+    ]
+   ]
+  }
+ },
+ "selected_breakdown": {
+  "shadow (B1, B2)": {
+   "recall": 0.0,
+   "hits": 0,
+   "objects": 8,
+   "recall_ci95": [
+    0.0,
+    0.3694166475528192
+   ],
+   "false_alarms": 0,
+   "area_m2": 2.09,
+   "fa_per_m2": 0.0,
+   "fa_per_m2_ci95": [
+    0.0,
+    1.762101465729161
+   ]
+  },
+  "sun, 1.5 m (B3-B6, B9)": {
+   "recall": 0.0,
+   "hits": 0,
+   "objects": 13,
+   "recall_ci95": [
+    0.0,
+    0.24705263800047092
+   ],
+   "false_alarms": 1,
+   "area_m2": 5.27,
+   "fa_per_m2": 0.18982490488431933,
+   "fa_per_m2_ci95": [
+    0.004805950492497287,
+    1.0576366767343228
+   ]
+  },
+  "sun, 1.0 m (B10-B18)": {
+   "recall": 0.0,
+   "hits": 0,
+   "objects": 16,
+   "recall_ci95": [
+    0.0,
+    0.2059072142078227
+   ],
+   "false_alarms": 0,
+   "area_m2": 4.07,
+   "fa_per_m2": 0.0,
+   "fa_per_m2_ci95": [
+    0.0,
+    0.9061373532259854
+   ]
+  },
+  "empty (C3, C4)": {
+   "recall": null,
+   "hits": 0,
+   "objects": 0,
+   "recall_ci95": null,
+   "false_alarms": 0,
+   "area_m2": 1.32,
+   "fa_per_m2": 0.0,
+   "fa_per_m2_ci95": [
+    0.0,
+    2.789883330442327
+   ]
+  }
+ },
+ "per_model_zoom": [
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.45,
+   "dev": {
+    "recall": 0.7142857142857143,
+    "hits": 5,
+    "objects": 7,
+    "recall_ci95": [
+     0.2904208637373427,
+     0.9633074338239145
+    ],
+    "false_alarms": 2,
+    "area_m2": 7.56,
+    "fa_per_m2": 0.2645647341991774,
+    "fa_per_m2_ci95": [
+     0.032040016699279306,
+     0.9556987862417321
+    ],
+    "per_object": [
+     [
+      "A12",
+      "washer",
+      true
+     ],
+     [
+      "A13",
+      "button",
+      true
+     ],
+     [
+      "A14",
+      "nut",
+      true
+     ],
+     [
+      "A15",
+      "nut",
+      true
+     ],
+     [
+      "A16",
+      "washer",
+      true
+     ],
+     [
+      "A19",
+      "needle",
+      false
+     ],
+     [
+      "A20",
+      "needle",
+      false
+     ]
+    ]
+   },
+   "test": {
+    "recall": 0.0,
+    "hits": 0,
+    "objects": 37,
+    "recall_ci95": [
+     0.0,
+     0.09489058741498987
+    ],
+    "false_alarms": 1,
+    "area_m2": 12.75,
+    "fa_per_m2": 0.07840250029608327,
+    "fa_per_m2_ci95": [
+     0.0019849794479844664,
+     0.4368307726077573
+    ],
+    "per_object": [
+     [
+      "B1",
+      "key head",
+      false
+     ],
+     [
+      "B1",
+      "white plastic",
+      false
+     ],
+     [
+      "B1",
+      "white bit",
+      false
+     ],
+     [
+      "B1",
+      "dark bit",
+      false
+     ],
+     [
+      "B2",
+      "key head",
+      false
+     ],
+     [
+      "B2",
+      "white plastic",
+      false
+     ],
+     [
+      "B2",
+      "white bit",
+      false
+     ],
+     [
+      "B2",
+      "dark bit",
+      false
+     ],
+     [
+      "B3",
+      "key head",
+      false
+     ],
+     [
+      "B3",
+      "white plastic",
+      false
+     ],
+     [
+      "B3",
+      "white bit",
+      false
+     ],
+     [
+      "B3",
+      "dark bit",
+      false
+     ],
+     [
+      "B4",
+      "key head",
+      false
+     ],
+     [
+      "B4",
+      "white plastic",
+      false
+     ],
+     [
+      "B4",
+      "white bit",
+      false
+     ],
+     [
+      "B4",
+      "dark bit",
+      false
+     ],
+     [
+      "B5",
+      "key head",
+      false
+     ],
+     [
+      "B5",
+      "white plastic",
+      false
+     ],
+     [
+      "B6",
+      "white plastic",
+      false
+     ],
+     [
+      "B6",
+      "white bit",
+      false
+     ],
+     [
+      "B9",
+      "white bit",
+      false
+     ],
+     [
+      "B10",
+      "white plastic",
+      false
+     ],
+     [
+      "B10",
+      "dark object",
+      false
+     ],
+     [
+      "B10",
+      "ring",
+      false
+     ],
+     [
+      "B11",
+      "white plastic",
+      false
+     ],
+     [
+      "B11",
+      "dark object",
+      false
+     ],
+     [
+      "B11",
+      "ring",
+      false
+     ],
+     [
+      "B12",
+      "dark object",
+      false
+     ],
+     [
+      "B12",
+      "ring",
+      false
+     ],
+     [
+      "B13",
+      "dark object",
+      false
+     ],
+     [
+      "B14",
+      "dark object",
+      false
+     ],
+     [
+      "B15",
+      "dark object",
+      false
+     ],
+     [
+      "B16",
+      "dark object",
+      false
+     ],
+     [
+      "B17",
+      "nut",
+      false
+     ],
+     [
+      "B17",
+      "dark object",
+      false
+     ],
+     [
+      "B18",
+      "nut",
+      false
+     ],
+     [
+      "B18",
+      "dark object",
+      false
+     ]
+    ]
+   }
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.7,
+   "dev": {
+    "recall": 0.5714285714285714,
+    "hits": 4,
+    "objects": 7,
+    "recall_ci95": [
+     0.184051567640083,
+     0.9010117215574921
+    ],
+    "false_alarms": 3,
+    "area_m2": 7.56,
+    "fa_per_m2": 0.39684710129876616,
+    "fa_per_m2_ci95": [
+     0.0818394128751578,
+     1.1597556346739921
+    ],
+    "per_object": [
+     [
+      "A12",
+      "washer",
+      true
+     ],
+     [
+      "A13",
+      "button",
+      true
+     ],
+     [
+      "A14",
+      "nut",
+      false
+     ],
+     [
+      "A15",
+      "nut",
+      true
+     ],
+     [
+      "A16",
+      "washer",
+      true
+     ],
+     [
+      "A19",
+      "needle",
+      false
+     ],
+     [
+      "A20",
+      "needle",
+      false
+     ]
+    ]
+   },
+   "test": {
+    "recall": 0.13513513513513514,
+    "hits": 5,
+    "objects": 37,
+    "recall_ci95": [
+     0.04537199234199395,
+     0.2877477973105722
+    ],
+    "false_alarms": 2,
+    "area_m2": 12.75,
+    "fa_per_m2": 0.15680500059216654,
+    "fa_per_m2_ci95": [
+     0.018989813032757326,
+     0.5664335770078368
+    ],
+    "per_object": [
+     [
+      "B1",
+      "key head",
+      false
+     ],
+     [
+      "B1",
+      "white plastic",
+      false
+     ],
+     [
+      "B1",
+      "white bit",
+      false
+     ],
+     [
+      "B1",
+      "dark bit",
+      false
+     ],
+     [
+      "B2",
+      "key head",
+      false
+     ],
+     [
+      "B2",
+      "white plastic",
+      false
+     ],
+     [
+      "B2",
+      "white bit",
+      false
+     ],
+     [
+      "B2",
+      "dark bit",
+      false
+     ],
+     [
+      "B3",
+      "key head",
+      false
+     ],
+     [
+      "B3",
+      "white plastic",
+      false
+     ],
+     [
+      "B3",
+      "white bit",
+      false
+     ],
+     [
+      "B3",
+      "dark bit",
+      false
+     ],
+     [
+      "B4",
+      "key head",
+      false
+     ],
+     [
+      "B4",
+      "white plastic",
+      false
+     ],
+     [
+      "B4",
+      "white bit",
+      false
+     ],
+     [
+      "B4",
+      "dark bit",
+      false
+     ],
+     [
+      "B5",
+      "key head",
+      false
+     ],
+     [
+      "B5",
+      "white plastic",
+      false
+     ],
+     [
+      "B6",
+      "white plastic",
+      false
+     ],
+     [
+      "B6",
+      "white bit",
+      false
+     ],
+     [
+      "B9",
+      "white bit",
+      false
+     ],
+     [
+      "B10",
+      "white plastic",
+      true
+     ],
+     [
+      "B10",
+      "dark object",
+      false
+     ],
+     [
+      "B10",
+      "ring",
+      true
+     ],
+     [
+      "B11",
+      "white plastic",
+      true
+     ],
+     [
+      "B11",
+      "dark object",
+      false
+     ],
+     [
+      "B11",
+      "ring",
+      false
+     ],
+     [
+      "B12",
+      "dark object",
+      false
+     ],
+     [
+      "B12",
+      "ring",
+      true
+     ],
+     [
+      "B13",
+      "dark object",
+      false
+     ],
+     [
+      "B14",
+      "dark object",
+      false
+     ],
+     [
+      "B15",
+      "dark object",
+      false
+     ],
+     [
+      "B16",
+      "dark object",
+      false
+     ],
+     [
+      "B17",
+      "nut",
+      false
+     ],
+     [
+      "B17",
+      "dark object",
+      false
+     ],
+     [
+      "B18",
+      "nut",
+      true
+     ],
+     [
+      "B18",
+      "dark object",
+      false
+     ]
+    ]
+   }
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.25,
+   "dev": {
+    "recall": 0.2857142857142857,
+    "hits": 2,
+    "objects": 7,
+    "recall_ci95": [
+     0.03669256617608555,
+     0.7095791362626572
+    ],
+    "false_alarms": 6,
+    "area_m2": 7.56,
+    "fa_per_m2": 0.7936942025975323,
+    "fa_per_m2_ci95": [
+     0.29127178395475156,
+     1.727538136774359
+    ],
+    "per_object": [
+     [
+      "A12",
+      "washer",
+      false
+     ],
+     [
+      "A13",
+      "button",
+      false
+     ],
+     [
+      "A14",
+      "nut",
+      true
+     ],
+     [
+      "A15",
+      "nut",
+      true
+     ],
+     [
+      "A16",
+      "washer",
+      false
+     ],
+     [
+      "A19",
+      "needle",
+      false
+     ],
+     [
+      "A20",
+      "needle",
+      false
+     ]
+    ]
+   },
+   "test": {
+    "recall": 0.0,
+    "hits": 0,
+    "objects": 37,
+    "recall_ci95": [
+     0.0,
+     0.09489058741498987
+    ],
+    "false_alarms": 14,
+    "area_m2": 12.75,
+    "fa_per_m2": 1.0977064656879034,
+    "fa_per_m2_ci95": [
+     0.6001263394442545,
+     1.8417649272855756
+    ],
+    "per_object": [
+     [
+      "B1",
+      "key head",
+      false
+     ],
+     [
+      "B1",
+      "white plastic",
+      false
+     ],
+     [
+      "B1",
+      "white bit",
+      false
+     ],
+     [
+      "B1",
+      "dark bit",
+      false
+     ],
+     [
+      "B2",
+      "key head",
+      false
+     ],
+     [
+      "B2",
+      "white plastic",
+      false
+     ],
+     [
+      "B2",
+      "white bit",
+      false
+     ],
+     [
+      "B2",
+      "dark bit",
+      false
+     ],
+     [
+      "B3",
+      "key head",
+      false
+     ],
+     [
+      "B3",
+      "white plastic",
+      false
+     ],
+     [
+      "B3",
+      "white bit",
+      false
+     ],
+     [
+      "B3",
+      "dark bit",
+      false
+     ],
+     [
+      "B4",
+      "key head",
+      false
+     ],
+     [
+      "B4",
+      "white plastic",
+      false
+     ],
+     [
+      "B4",
+      "white bit",
+      false
+     ],
+     [
+      "B4",
+      "dark bit",
+      false
+     ],
+     [
+      "B5",
+      "key head",
+      false
+     ],
+     [
+      "B5",
+      "white plastic",
+      false
+     ],
+     [
+      "B6",
+      "white plastic",
+      false
+     ],
+     [
+      "B6",
+      "white bit",
+      false
+     ],
+     [
+      "B9",
+      "white bit",
+      false
+     ],
+     [
+      "B10",
+      "white plastic",
+      false
+     ],
+     [
+      "B10",
+      "dark object",
+      false
+     ],
+     [
+      "B10",
+      "ring",
+      false
+     ],
+     [
+      "B11",
+      "white plastic",
+      false
+     ],
+     [
+      "B11",
+      "dark object",
+      false
+     ],
+     [
+      "B11",
+      "ring",
+      false
+     ],
+     [
+      "B12",
+      "dark object",
+      false
+     ],
+     [
+      "B12",
+      "ring",
+      false
+     ],
+     [
+      "B13",
+      "dark object",
+      false
+     ],
+     [
+      "B14",
+      "dark object",
+      false
+     ],
+     [
+      "B15",
+      "dark object",
+      false
+     ],
+     [
+      "B16",
+      "dark object",
+      false
+     ],
+     [
+      "B17",
+      "nut",
+      false
+     ],
+     [
+      "B17",
+      "dark object",
+      false
+     ],
+     [
+      "B18",
+      "nut",
+      false
+     ],
+     [
+      "B18",
+      "dark object",
+      false
+     ]
+    ]
+   }
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.75,
+   "dev": {
+    "recall": 0.42857142857142855,
+    "hits": 3,
+    "objects": 7,
+    "recall_ci95": [
+     0.09898827844250786,
+     0.8159484323599169
+    ],
+    "false_alarms": 3,
+    "area_m2": 7.56,
+    "fa_per_m2": 0.39684710129876616,
+    "fa_per_m2_ci95": [
+     0.0818394128751578,
+     1.1597556346739921
+    ],
+    "per_object": [
+     [
+      "A12",
+      "washer",
+      false
+     ],
+     [
+      "A13",
+      "button",
+      false
+     ],
+     [
+      "A14",
+      "nut",
+      true
+     ],
+     [
+      "A15",
+      "nut",
+      true
+     ],
+     [
+      "A16",
+      "washer",
+      true
+     ],
+     [
+      "A19",
+      "needle",
+      false
+     ],
+     [
+      "A20",
+      "needle",
+      false
+     ]
+    ]
+   },
+   "test": {
+    "recall": 0.10810810810810811,
+    "hits": 4,
+    "objects": 37,
+    "recall_ci95": [
+     0.030251965068749623,
+     0.25417593607747896
+    ],
+    "false_alarms": 2,
+    "area_m2": 12.75,
+    "fa_per_m2": 0.15681520938398621,
+    "fa_per_m2_ci95": [
+     0.01899104936480805,
+     0.5664704546740178
+    ],
+    "per_object": [
+     [
+      "B1",
+      "key head",
+      false
+     ],
+     [
+      "B1",
+      "white plastic",
+      false
+     ],
+     [
+      "B1",
+      "white bit",
+      false
+     ],
+     [
+      "B1",
+      "dark bit",
+      false
+     ],
+     [
+      "B2",
+      "key head",
+      false
+     ],
+     [
+      "B2",
+      "white plastic",
+      false
+     ],
+     [
+      "B2",
+      "white bit",
+      false
+     ],
+     [
+      "B2",
+      "dark bit",
+      false
+     ],
+     [
+      "B3",
+      "key head",
+      true
+     ],
+     [
+      "B3",
+      "white plastic",
+      false
+     ],
+     [
+      "B3",
+      "white bit",
+      false
+     ],
+     [
+      "B3",
+      "dark bit",
+      false
+     ],
+     [
+      "B4",
+      "key head",
+      false
+     ],
+     [
+      "B4",
+      "white plastic",
+      false
+     ],
+     [
+      "B4",
+      "white bit",
+      false
+     ],
+     [
+      "B4",
+      "dark bit",
+      false
+     ],
+     [
+      "B5",
+      "key head",
+      false
+     ],
+     [
+      "B5",
+      "white plastic",
+      false
+     ],
+     [
+      "B6",
+      "white plastic",
+      false
+     ],
+     [
+      "B6",
+      "white bit",
+      false
+     ],
+     [
+      "B9",
+      "white bit",
+      false
+     ],
+     [
+      "B10",
+      "white plastic",
+      false
+     ],
+     [
+      "B10",
+      "dark object",
+      false
+     ],
+     [
+      "B10",
+      "ring",
+      true
+     ],
+     [
+      "B11",
+      "white plastic",
+      true
+     ],
+     [
+      "B11",
+      "dark object",
+      false
+     ],
+     [
+      "B11",
+      "ring",
+      true
+     ],
+     [
+      "B12",
+      "dark object",
+      false
+     ],
+     [
+      "B12",
+      "ring",
+      false
+     ],
+     [
+      "B13",
+      "dark object",
+      false
+     ],
+     [
+      "B14",
+      "dark object",
+      false
+     ],
+     [
+      "B15",
+      "dark object",
+      false
+     ],
+     [
+      "B16",
+      "dark object",
+      false
+     ],
+     [
+      "B17",
+      "nut",
+      false
+     ],
+     [
+      "B17",
+      "dark object",
+      false
+     ],
+     [
+      "B18",
+      "nut",
+      false
+     ],
+     [
+      "B18",
+      "dark object",
+      false
+     ]
+    ]
+   }
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.9,
+   "dev": {
+    "recall": 0.0,
+    "hits": 0,
+    "objects": 7,
+    "recall_ci95": [
+     0.0,
+     0.40961639722500337
+    ],
+    "false_alarms": 0,
+    "area_m2": 7.56,
+    "fa_per_m2": 0.0,
+    "fa_per_m2_ci95": [
+     0.0,
+     0.48797370613523006
+    ],
+    "per_object": [
+     [
+      "A12",
+      "washer",
+      false
+     ],
+     [
+      "A13",
+      "button",
+      false
+     ],
+     [
+      "A14",
+      "nut",
+      false
+     ],
+     [
+      "A15",
+      "nut",
+      false
+     ],
+     [
+      "A16",
+      "washer",
+      false
+     ],
+     [
+      "A19",
+      "needle",
+      false
+     ],
+     [
+      "A20",
+      "needle",
+      false
+     ]
+    ]
+   },
+   "test": {
+    "recall": 0.0,
+    "hits": 0,
+    "objects": 37,
+    "recall_ci95": [
+     0.0,
+     0.09489058741498987
+    ],
+    "false_alarms": 0,
+    "area_m2": 12.75,
+    "fa_per_m2": 0.0,
+    "fa_per_m2_ci95": [
+     0.0,
+     0.2892299252217663
+    ],
+    "per_object": [
+     [
+      "B1",
+      "key head",
+      false
+     ],
+     [
+      "B1",
+      "white plastic",
+      false
+     ],
+     [
+      "B1",
+      "white bit",
+      false
+     ],
+     [
+      "B1",
+      "dark bit",
+      false
+     ],
+     [
+      "B2",
+      "key head",
+      false
+     ],
+     [
+      "B2",
+      "white plastic",
+      false
+     ],
+     [
+      "B2",
+      "white bit",
+      false
+     ],
+     [
+      "B2",
+      "dark bit",
+      false
+     ],
+     [
+      "B3",
+      "key head",
+      false
+     ],
+     [
+      "B3",
+      "white plastic",
+      false
+     ],
+     [
+      "B3",
+      "white bit",
+      false
+     ],
+     [
+      "B3",
+      "dark bit",
+      false
+     ],
+     [
+      "B4",
+      "key head",
+      false
+     ],
+     [
+      "B4",
+      "white plastic",
+      false
+     ],
+     [
+      "B4",
+      "white bit",
+      false
+     ],
+     [
+      "B4",
+      "dark bit",
+      false
+     ],
+     [
+      "B5",
+      "key head",
+      false
+     ],
+     [
+      "B5",
+      "white plastic",
+      false
+     ],
+     [
+      "B6",
+      "white plastic",
+      false
+     ],
+     [
+      "B6",
+      "white bit",
+      false
+     ],
+     [
+      "B9",
+      "white bit",
+      false
+     ],
+     [
+      "B10",
+      "white plastic",
+      false
+     ],
+     [
+      "B10",
+      "dark object",
+      false
+     ],
+     [
+      "B10",
+      "ring",
+      false
+     ],
+     [
+      "B11",
+      "white plastic",
+      false
+     ],
+     [
+      "B11",
+      "dark object",
+      false
+     ],
+     [
+      "B11",
+      "ring",
+      false
+     ],
+     [
+      "B12",
+      "dark object",
+      false
+     ],
+     [
+      "B12",
+      "ring",
+      false
+     ],
+     [
+      "B13",
+      "dark object",
+      false
+     ],
+     [
+      "B14",
+      "dark object",
+      false
+     ],
+     [
+      "B15",
+      "dark object",
+      false
+     ],
+     [
+      "B16",
+      "dark object",
+      false
+     ],
+     [
+      "B17",
+      "nut",
+      false
+     ],
+     [
+      "B17",
+      "dark object",
+      false
+     ],
+     [
+      "B18",
+      "nut",
+      false
+     ],
+     [
+      "B18",
+      "dark object",
+      false
+     ]
+    ]
+   }
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.8,
+   "dev": {
+    "recall": 0.42857142857142855,
+    "hits": 3,
+    "objects": 7,
+    "recall_ci95": [
+     0.09898827844250786,
+     0.8159484323599169
+    ],
+    "false_alarms": 0,
+    "area_m2": 7.56,
+    "fa_per_m2": 0.0,
+    "fa_per_m2_ci95": [
+     0.0,
+     0.48797370613523006
+    ],
+    "per_object": [
+     [
+      "A12",
+      "washer",
+      false
+     ],
+     [
+      "A13",
+      "button",
+      false
+     ],
+     [
+      "A14",
+      "nut",
+      true
+     ],
+     [
+      "A15",
+      "nut",
+      true
+     ],
+     [
+      "A16",
+      "washer",
+      true
+     ],
+     [
+      "A19",
+      "needle",
+      false
+     ],
+     [
+      "A20",
+      "needle",
+      false
+     ]
+    ]
+   },
+   "test": {
+    "recall": 0.05405405405405406,
+    "hits": 2,
+    "objects": 37,
+    "recall_ci95": [
+     0.006614570411528816,
+     0.1819491183777493
+    ],
+    "false_alarms": 0,
+    "area_m2": 12.75,
+    "fa_per_m2": 0.0,
+    "fa_per_m2_ci95": [
+     0.0,
+     0.2892299252217663
+    ],
+    "per_object": [
+     [
+      "B1",
+      "key head",
+      false
+     ],
+     [
+      "B1",
+      "white plastic",
+      false
+     ],
+     [
+      "B1",
+      "white bit",
+      false
+     ],
+     [
+      "B1",
+      "dark bit",
+      false
+     ],
+     [
+      "B2",
+      "key head",
+      false
+     ],
+     [
+      "B2",
+      "white plastic",
+      false
+     ],
+     [
+      "B2",
+      "white bit",
+      false
+     ],
+     [
+      "B2",
+      "dark bit",
+      false
+     ],
+     [
+      "B3",
+      "key head",
+      false
+     ],
+     [
+      "B3",
+      "white plastic",
+      false
+     ],
+     [
+      "B3",
+      "white bit",
+      false
+     ],
+     [
+      "B3",
+      "dark bit",
+      false
+     ],
+     [
+      "B4",
+      "key head",
+      false
+     ],
+     [
+      "B4",
+      "white plastic",
+      false
+     ],
+     [
+      "B4",
+      "white bit",
+      false
+     ],
+     [
+      "B4",
+      "dark bit",
+      false
+     ],
+     [
+      "B5",
+      "key head",
+      false
+     ],
+     [
+      "B5",
+      "white plastic",
+      false
+     ],
+     [
+      "B6",
+      "white plastic",
+      false
+     ],
+     [
+      "B6",
+      "white bit",
+      false
+     ],
+     [
+      "B9",
+      "white bit",
+      false
+     ],
+     [
+      "B10",
+      "white plastic",
+      true
+     ],
+     [
+      "B10",
+      "dark object",
+      false
+     ],
+     [
+      "B10",
+      "ring",
+      false
+     ],
+     [
+      "B11",
+      "white plastic",
+      true
+     ],
+     [
+      "B11",
+      "dark object",
+      false
+     ],
+     [
+      "B11",
+      "ring",
+      false
+     ],
+     [
+      "B12",
+      "dark object",
+      false
+     ],
+     [
+      "B12",
+      "ring",
+      false
+     ],
+     [
+      "B13",
+      "dark object",
+      false
+     ],
+     [
+      "B14",
+      "dark object",
+      false
+     ],
+     [
+      "B15",
+      "dark object",
+      false
+     ],
+     [
+      "B16",
+      "dark object",
+      false
+     ],
+     [
+      "B17",
+      "nut",
+      false
+     ],
+     [
+      "B17",
+      "dark object",
+      false
+     ],
+     [
+      "B18",
+      "nut",
+      false
+     ],
+     [
+      "B18",
+      "dark object",
+      false
+     ]
+    ]
+   }
+  }
+ ],
+ "full_grid": [
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.1,
+   "dev_recall": 0.7142857142857143,
+   "dev_fa": 5.15901231688396,
+   "test_recall": 0.05405405405405406,
+   "test_fa": 0.8624275032569159
+  },
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.15,
+   "dev_recall": 0.7142857142857143,
+   "dev_fa": 3.0424944432905403,
+   "test_recall": 0.05405405405405406,
+   "test_fa": 0.6272200023686662
+  },
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.2,
+   "dev_recall": 0.7142857142857143,
+   "dev_fa": 2.1165178735934194,
+   "test_recall": 0.05405405405405406,
+   "test_fa": 0.6272200023686662
+  },
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.25,
+   "dev_recall": 0.7142857142857143,
+   "dev_fa": 1.455106038095476,
+   "test_recall": 0.02702702702702703,
+   "test_fa": 0.15680500059216654
+  },
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.3,
+   "dev_recall": 0.7142857142857143,
+   "dev_fa": 1.0582589367967097,
+   "test_recall": 0.02702702702702703,
+   "test_fa": 0.15680500059216654
+  },
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.35,
+   "dev_recall": 0.7142857142857143,
+   "dev_fa": 0.7936942025975323,
+   "test_recall": 0.02702702702702703,
+   "test_fa": 0.15680500059216654
+  },
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.4,
+   "dev_recall": 0.7142857142857143,
+   "dev_fa": 0.5291294683983548,
+   "test_recall": 0.0,
+   "test_fa": 0.15680500059216654
+  },
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.45,
+   "dev_recall": 0.7142857142857143,
+   "dev_fa": 0.2645647341991774,
+   "test_recall": 0.0,
+   "test_fa": 0.07840250029608327
+  },
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.5,
+   "dev_recall": 0.5714285714285714,
+   "dev_fa": 0.2645647341991774,
+   "test_recall": 0.0,
+   "test_fa": 0.07840250029608327
+  },
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.55,
+   "dev_recall": 0.5714285714285714,
+   "dev_fa": 0.2645647341991774,
+   "test_recall": 0.0,
+   "test_fa": 0.07840250029608327
+  },
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.6,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 0.1322823670995887,
+   "test_recall": 0.0,
+   "test_fa": 0.07840250029608327
+  },
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.65,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 0.1322823670995887,
+   "test_recall": 0.0,
+   "test_fa": 0.07840250029608327
+  },
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.7,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 0.1322823670995887,
+   "test_recall": 0.0,
+   "test_fa": 0.0
+  },
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.75,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 0.1322823670995887,
+   "test_recall": 0.0,
+   "test_fa": 0.0
+  },
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.8,
+   "dev_recall": 0.14285714285714285,
+   "dev_fa": 0.0,
+   "test_recall": 0.0,
+   "test_fa": 0.0
+  },
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.85,
+   "dev_recall": 0.0,
+   "dev_fa": 0.0,
+   "test_recall": 0.0,
+   "test_fa": 0.0
+  },
+  {
+   "zoom": 1,
+   "model": "day_model_YOLO11s",
+   "conf": 0.9,
+   "dev_recall": 0.0,
+   "dev_fa": 0.0,
+   "test_recall": 0.0,
+   "test_fa": 0.0
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.1,
+   "dev_recall": 0.7142857142857143,
+   "dev_fa": 10.979436469265863,
+   "test_recall": 0.2702702702702703,
+   "test_fa": 8.153860030792659
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.15,
+   "dev_recall": 0.7142857142857143,
+   "dev_fa": 8.33378912727409,
+   "test_recall": 0.2702702702702703,
+   "test_fa": 4.860955018357163
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.2,
+   "dev_recall": 0.5714285714285714,
+   "dev_fa": 6.614118354979436,
+   "test_recall": 0.2702702702702703,
+   "test_fa": 2.979295011251164
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.25,
+   "dev_recall": 0.5714285714285714,
+   "dev_fa": 5.688141785282315,
+   "test_recall": 0.24324324324324326,
+   "test_fa": 2.2736725085864147
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.3,
+   "dev_recall": 0.5714285714285714,
+   "dev_fa": 4.365318114286428,
+   "test_recall": 0.24324324324324326,
+   "test_fa": 1.7248550065138317
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.35,
+   "dev_recall": 0.5714285714285714,
+   "dev_fa": 3.7039062787884838,
+   "test_recall": 0.21621621621621623,
+   "test_fa": 1.0976350041451657
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.4,
+   "dev_recall": 0.5714285714285714,
+   "dev_fa": 3.307059177489718,
+   "test_recall": 0.21621621621621623,
+   "test_fa": 0.7840250029608327
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.45,
+   "dev_recall": 0.5714285714285714,
+   "dev_fa": 2.2488002406930083,
+   "test_recall": 0.21621621621621623,
+   "test_fa": 0.5488175020725828
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.5,
+   "dev_recall": 0.5714285714285714,
+   "dev_fa": 1.8519531393942419,
+   "test_recall": 0.21621621621621623,
+   "test_fa": 0.4704150017764996
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.55,
+   "dev_recall": 0.5714285714285714,
+   "dev_fa": 1.5873884051950646,
+   "test_recall": 0.21621621621621623,
+   "test_fa": 0.39201250148041633
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.6,
+   "dev_recall": 0.5714285714285714,
+   "dev_fa": 1.0582589367967097,
+   "test_recall": 0.21621621621621623,
+   "test_fa": 0.3136100011843331
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.65,
+   "dev_recall": 0.5714285714285714,
+   "dev_fa": 0.5291294683983548,
+   "test_recall": 0.1891891891891892,
+   "test_fa": 0.3136100011843331
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.7,
+   "dev_recall": 0.5714285714285714,
+   "dev_fa": 0.39684710129876616,
+   "test_recall": 0.13513513513513514,
+   "test_fa": 0.15680500059216654
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.75,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 0.2645647341991774,
+   "test_recall": 0.05405405405405406,
+   "test_fa": 0.07840250029608327
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.8,
+   "dev_recall": 0.2857142857142857,
+   "dev_fa": 0.2645647341991774,
+   "test_recall": 0.0,
+   "test_fa": 0.0
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.85,
+   "dev_recall": 0.0,
+   "dev_fa": 0.2645647341991774,
+   "test_recall": 0.0,
+   "test_fa": 0.0
+  },
+  {
+   "zoom": 1,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.9,
+   "dev_recall": 0.0,
+   "dev_fa": 0.1322823670995887,
+   "test_recall": 0.0,
+   "test_fa": 0.0
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.1,
+   "dev_recall": 0.2857142857142857,
+   "dev_fa": 3.7039062787884838,
+   "test_recall": 0.0,
+   "test_fa": 5.253309514363538
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.15,
+   "dev_recall": 0.2857142857142857,
+   "dev_fa": 2.1165178735934194,
+   "test_recall": 0.0,
+   "test_fa": 2.6658585595277655
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.2,
+   "dev_recall": 0.2857142857142857,
+   "dev_fa": 1.5873884051950646,
+   "test_recall": 0.0,
+   "test_fa": 1.3329292797638828
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.25,
+   "dev_recall": 0.2857142857142857,
+   "dev_fa": 0.7936942025975323,
+   "test_recall": 0.0,
+   "test_fa": 1.0977064656879034
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.3,
+   "dev_recall": 0.14285714285714285,
+   "dev_fa": 0.6614118354979436,
+   "test_recall": 0.0,
+   "test_fa": 0.784076046919931
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.35,
+   "dev_recall": 0.14285714285714285,
+   "dev_fa": 0.5291294683983548,
+   "test_recall": 0.0,
+   "test_fa": 0.5488532328439517
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.4,
+   "dev_recall": 0.14285714285714285,
+   "dev_fa": 0.5291294683983548,
+   "test_recall": 0.0,
+   "test_fa": 0.4704456281519586
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.45,
+   "dev_recall": 0.14285714285714285,
+   "dev_fa": 0.39684710129876616,
+   "test_recall": 0.0,
+   "test_fa": 0.31363041876797243
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.5,
+   "dev_recall": 0.14285714285714285,
+   "dev_fa": 0.39684710129876616,
+   "test_recall": 0.0,
+   "test_fa": 0.31363041876797243
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.55,
+   "dev_recall": 0.0,
+   "dev_fa": 0.1322823670995887,
+   "test_recall": 0.0,
+   "test_fa": 0.2352228140759793
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.6,
+   "dev_recall": 0.0,
+   "dev_fa": 0.1322823670995887,
+   "test_recall": 0.0,
+   "test_fa": 0.2352228140759793
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.65,
+   "dev_recall": 0.0,
+   "dev_fa": 0.1322823670995887,
+   "test_recall": 0.0,
+   "test_fa": 0.2352228140759793
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.7,
+   "dev_recall": 0.0,
+   "dev_fa": 0.1322823670995887,
+   "test_recall": 0.0,
+   "test_fa": 0.07840760469199311
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.75,
+   "dev_recall": 0.0,
+   "dev_fa": 0.1322823670995887,
+   "test_recall": 0.0,
+   "test_fa": 0.07840760469199311
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.8,
+   "dev_recall": 0.0,
+   "dev_fa": 0.1322823670995887,
+   "test_recall": 0.0,
+   "test_fa": 0.07840760469199311
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.85,
+   "dev_recall": 0.0,
+   "dev_fa": 0.1322823670995887,
+   "test_recall": 0.0,
+   "test_fa": 0.07840760469199311
+  },
+  {
+   "zoom": 2,
+   "model": "day_model_YOLO11s",
+   "conf": 0.9,
+   "dev_recall": 0.0,
+   "dev_fa": 0.1322823670995887,
+   "test_recall": 0.0,
+   "test_fa": 0.07840760469199311
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.1,
+   "dev_recall": 1.0,
+   "dev_fa": 38.891015927279085,
+   "test_recall": 0.35135135135135137,
+   "test_fa": 50.651312631027544
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.15,
+   "dev_recall": 1.0,
+   "dev_fa": 28.572991293511162,
+   "test_recall": 0.2702702702702703,
+   "test_fa": 29.716482178265387
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.2,
+   "dev_recall": 0.8571428571428571,
+   "dev_fa": 20.63604926753584,
+   "test_recall": 0.2702702702702703,
+   "test_fa": 19.366678358922297
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.25,
+   "dev_recall": 0.8571428571428571,
+   "dev_fa": 16.53529588744859,
+   "test_recall": 0.2702702702702703,
+   "test_fa": 13.015662378870855
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.3,
+   "dev_recall": 0.7142857142857143,
+   "dev_fa": 12.963671975759693,
+   "test_recall": 0.21621621621621623,
+   "test_fa": 8.468021306735254
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.35,
+   "dev_recall": 0.7142857142857143,
+   "dev_fa": 9.656612798269975,
+   "test_recall": 0.21621621621621623,
+   "test_fa": 5.096494304979552
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.4,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 7.2755301904773795,
+   "test_recall": 0.1891891891891892,
+   "test_fa": 3.3715270017557035
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.45,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 5.688141785282315,
+   "test_recall": 0.1891891891891892,
+   "test_fa": 1.8817825126078345
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.5,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 3.9684710129876613,
+   "test_recall": 0.1891891891891892,
+   "test_fa": 1.4113368844558758
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.55,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 2.910212076190952,
+   "test_recall": 0.16216216216216217,
+   "test_fa": 0.6272608375359449
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.6,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 2.1165178735934194,
+   "test_recall": 0.16216216216216217,
+   "test_fa": 0.3920380234599655
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.65,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 1.455106038095476,
+   "test_recall": 0.16216216216216217,
+   "test_fa": 0.2352228140759793
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.7,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 0.9259765696971209,
+   "test_recall": 0.16216216216216217,
+   "test_fa": 0.15681520938398621
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.75,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 0.39684710129876616,
+   "test_recall": 0.10810810810810811,
+   "test_fa": 0.15681520938398621
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.8,
+   "dev_recall": 0.2857142857142857,
+   "dev_fa": 0.2645647341991774,
+   "test_recall": 0.0,
+   "test_fa": 0.07840760469199311
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.85,
+   "dev_recall": 0.0,
+   "dev_fa": 0.2645647341991774,
+   "test_recall": 0.0,
+   "test_fa": 0.07840760469199311
+  },
+  {
+   "zoom": 2,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.9,
+   "dev_recall": 0.0,
+   "dev_fa": 0.1322823670995887,
+   "test_recall": 0.0,
+   "test_fa": 0.07840760469199311
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.1,
+   "dev_recall": 0.14285714285714285,
+   "dev_fa": 5.423577051083138,
+   "test_recall": 0.0,
+   "test_fa": 6.742907671144422
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.15,
+   "dev_recall": 0.0,
+   "dev_fa": 3.1747768103901293,
+   "test_recall": 0.0,
+   "test_fa": 3.9987010607949474
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.2,
+   "dev_recall": 0.0,
+   "dev_fa": 2.1165178735934194,
+   "test_recall": 0.0,
+   "test_fa": 2.3521770945852634
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.25,
+   "dev_recall": 0.0,
+   "dev_fa": 1.455106038095476,
+   "test_recall": 0.0,
+   "test_fa": 1.7249298693625263
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.3,
+   "dev_recall": 0.0,
+   "dev_fa": 1.3228236709958872,
+   "test_recall": 0.0,
+   "test_fa": 1.0976826441397896
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.35,
+   "dev_recall": 0.0,
+   "dev_fa": 0.9259765696971209,
+   "test_recall": 0.0,
+   "test_fa": 0.9408708378341053
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.4,
+   "dev_recall": 0.0,
+   "dev_fa": 0.5291294683983548,
+   "test_recall": 0.0,
+   "test_fa": 0.47043541891705265
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.45,
+   "dev_recall": 0.0,
+   "dev_fa": 0.39684710129876616,
+   "test_recall": 0.0,
+   "test_fa": 0.3920295157642105
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.5,
+   "dev_recall": 0.0,
+   "dev_fa": 0.39684710129876616,
+   "test_recall": 0.0,
+   "test_fa": 0.15681180630568423
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.55,
+   "dev_recall": 0.0,
+   "dev_fa": 0.2645647341991774,
+   "test_recall": 0.0,
+   "test_fa": 0.07840590315284211
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.6,
+   "dev_recall": 0.0,
+   "dev_fa": 0.1322823670995887,
+   "test_recall": 0.0,
+   "test_fa": 0.07840590315284211
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.65,
+   "dev_recall": 0.0,
+   "dev_fa": 0.0,
+   "test_recall": 0.0,
+   "test_fa": 0.07840590315284211
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.7,
+   "dev_recall": 0.0,
+   "dev_fa": 0.0,
+   "test_recall": 0.0,
+   "test_fa": 0.07840590315284211
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.75,
+   "dev_recall": 0.0,
+   "dev_fa": 0.0,
+   "test_recall": 0.0,
+   "test_fa": 0.0
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.8,
+   "dev_recall": 0.0,
+   "dev_fa": 0.0,
+   "test_recall": 0.0,
+   "test_fa": 0.0
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.85,
+   "dev_recall": 0.0,
+   "dev_fa": 0.0,
+   "test_recall": 0.0,
+   "test_fa": 0.0
+  },
+  {
+   "zoom": 3,
+   "model": "day_model_YOLO11s",
+   "conf": 0.9,
+   "dev_recall": 0.0,
+   "dev_fa": 0.0,
+   "test_recall": 0.0,
+   "test_fa": 0.0
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.1,
+   "dev_recall": 1.0,
+   "dev_fa": 142.60039173335664,
+   "test_recall": 0.16216216216216217,
+   "test_fa": 58.72602146147874
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.15,
+   "dev_recall": 0.8571428571428571,
+   "dev_fa": 99.87318716018947,
+   "test_recall": 0.13513513513513514,
+   "test_fa": 37.39961580390568
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.2,
+   "dev_recall": 0.8571428571428571,
+   "dev_fa": 69.58052509438366,
+   "test_recall": 0.13513513513513514,
+   "test_fa": 26.187571653049265
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.25,
+   "dev_recall": 0.8571428571428571,
+   "dev_fa": 51.72240553593919,
+   "test_recall": 0.13513513513513514,
+   "test_fa": 18.817416756682107
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.3,
+   "dev_recall": 0.8571428571428571,
+   "dev_fa": 39.42014539567744,
+   "test_recall": 0.13513513513513514,
+   "test_fa": 14.269874373817263
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.35,
+   "dev_recall": 0.8571428571428571,
+   "dev_fa": 30.689509167104582,
+   "test_recall": 0.13513513513513514,
+   "test_fa": 10.584796925633684
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.4,
+   "dev_recall": 0.8571428571428571,
+   "dev_fa": 23.149414242428026,
+   "test_recall": 0.13513513513513514,
+   "test_fa": 7.213343090061474
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.45,
+   "dev_recall": 0.8571428571428571,
+   "dev_fa": 16.799860621647767,
+   "test_recall": 0.10810810810810811,
+   "test_fa": 5.802036833310316
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.5,
+   "dev_recall": 0.5714285714285714,
+   "dev_fa": 12.566824874460927,
+   "test_recall": 0.10810810810810811,
+   "test_fa": 4.390730576559158
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.55,
+   "dev_recall": 0.5714285714285714,
+   "dev_fa": 9.25976569697121,
+   "test_recall": 0.10810810810810811,
+   "test_fa": 2.7442066103494738
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.6,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 5.952706519481492,
+   "test_recall": 0.08108108108108109,
+   "test_fa": 1.568118063056842
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.65,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 2.2488002406930083,
+   "test_recall": 0.05405405405405406,
+   "test_fa": 0.9408708378341053
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.7,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 0.6614118354979436,
+   "test_recall": 0.05405405405405406,
+   "test_fa": 0.5488413220698948
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.75,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 0.1322823670995887,
+   "test_recall": 0.05405405405405406,
+   "test_fa": 0.31362361261136845
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.8,
+   "dev_recall": 0.42857142857142855,
+   "dev_fa": 0.0,
+   "test_recall": 0.05405405405405406,
+   "test_fa": 0.0
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.85,
+   "dev_recall": 0.14285714285714285,
+   "dev_fa": 0.0,
+   "test_recall": 0.0,
+   "test_fa": 0.0
+  },
+  {
+   "zoom": 3,
+   "model": "student_YOLO11n_P2",
+   "conf": 0.9,
+   "dev_recall": 0.0,
+   "dev_fa": 0.0,
+   "test_recall": 0.0,
+   "test_fa": 0.0
+  }
+ ]
+}
