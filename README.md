@@ -1,15 +1,25 @@
-# Zoid Technologies — Deep Learning Engineer (Vision): Technical Assignment
+# Runway Debris (FOD) Detection & GNSS-Free UAV Navigation
 
-**Candidate:** S. Kranthi Kumar Chowdary · **Submitted:** 22 November 2026
+Design studies with experiments for two defence / airfield vision problems:
+**(1)** detecting foreign-object debris down to 3 mm from a moving vehicle, by day and at night, and
+**(2)** navigating a small UAV for 10 km without GNSS.
 
-This repository holds the code, data and figures for the technical assignment.
+| | |
+|---|---|
+| **Problem** | 3 mm debris on textured asphalt at 0.548 mm/px, at night; and UAV position error without satellite navigation |
+| **What I built** | 7 pre-registered detection experiments on FOD-A (YOLO11 + stride-4 P2 head, distillation, light-level and colour simulations), a real-road field test with 47 photos I captured, a pixel → lat/lon geolocation module with tests, and an error-budget model for GNSS-free navigation |
+| **Result** | A YOLO11n-P2 beats a YOLO11s by **+8.5 recall points** on objects ≤ 8 px (89.0 % vs 79.9 %, n = 10,048, McNemar p ≈ 10⁻¹⁷¹) at about half the compute; field test found every metal nut and ring with < 1 false alarm per m²; navigation model gives **33–58 m** error at the 10 km waypoint |
+| **Rigour** | Found that FOD-A's official split leaks neighbouring frames into test (93.8 % of test images) and re-split by frame blocks; exact Clopper–Pearson intervals; bugs logged, not hidden |
+| **Stack** | PyTorch · Ultralytics YOLO11 · OpenCV · SciPy · Graphviz |
 
-| Task | Topic | Status in this repo |
+| Part | Topic | In this repo |
 | --- | --- | --- |
-| 1 (compulsory) | Vehicle-mounted FOD detection, classification and prioritisation | Field test code + 47 photos, rig and AI-architecture diagrams |
-| 2 (compulsory) | Night-time FOD detection | Night rig, timing and compute diagrams |
-| 4 (primary) | GNSS-independent navigation for a small UAV | Payload, architecture and estimator/integrity diagrams; pseudocode in `task4_navigation/design_notes/` |
-| 3 (additional) | Pixel → latitude/longitude | `pixel_to_latlon.py` reference implementation + tests |
+| Detection | Vehicle-mounted FOD detection, classification and prioritisation | Field-test code + 47 photos, rig and AI-architecture diagrams, experiments X1–X7 |
+| Night | Night-time FOD detection | Night rig, timing and compute diagrams; light-level experiment X3 |
+| Navigation | GNSS-independent navigation for a small UAV | Payload, architecture, estimator/integrity diagrams; pseudocode in `task4_navigation/design_notes/` |
+| Geolocation | Pixel → latitude/longitude | `pixel_to_latlon.py` reference implementation + tests |
+
+Detailed findings: [`task1_experiments/README.md`](task1_experiments/README.md).
 
 ## Repository layout
 
@@ -30,7 +40,7 @@ figures/                all generated figures
 ```bash
 pip install -r requirements.txt
 
-# Task 3: reproduce the worked example from the brief
+# Task 3: reproduce the worked example
 cd task3_geolocation
 python pixel_to_latlon.py        # FOD at 15.384523552 N, 73.832856025 E
 python -m pytest -q              # 4 passed
@@ -65,4 +75,4 @@ rig scale; `figs.py` and `top.py` draw the figures.
 
 ## Licence
 
-Shared for the purpose of the Zoid Technologies hiring assessment.
+MIT. Photos in `data/field_photos/` were taken by the author.
