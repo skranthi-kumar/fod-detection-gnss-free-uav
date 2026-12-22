@@ -28,13 +28,14 @@ Some experiment code has additional dependencies. Follow the instructions in the
 
 ## Tests
 
-From the repository root, run:
+Run the geolocation tests using the command documented by the project:
 
 ```bash
+cd task3_geolocation
 python -m pytest -q
 ```
 
-The geolocation module also documents a focused test command in `task3_geolocation/`. If a change affects a specific experiment or analysis script, include the relevant validation command and its output in your pull request.
+This currently covers the documented geolocation checks. If a change affects another experiment or analysis script, include the relevant validation command and its output in your pull request.
 
 ## Pull requests
 
